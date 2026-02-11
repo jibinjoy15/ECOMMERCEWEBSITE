@@ -1,0 +1,49 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="CARPROJECT.Site1" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oberlo - Auth Pages</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- Custom CSS (optional) -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <!-- Header -->
+        <header class="bg-dark text-white p-3">
+            <div class="container d-flex justify-content-between align-items-center">
+                <h2 class="m-0">OBERLO</h2>
+               <%-- <nav>
+                    <a href="~/Home.aspx" class="text-white mx-2">Home</a>
+                    <a href="~/Login.aspx" class="text-white mx-2">Login</a>
+                    <a href="~/Register.aspx" class="text-white mx-2">Register</a>
+                </nav>--%>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="container my-5">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-light text-center py-3">
+            <p class="mb-0">&copy; 2025 Oberlo. All rights reserved.</p>
+        </footer>
+
+        <!-- Scripts -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+    </form>
+</body>
+</html>

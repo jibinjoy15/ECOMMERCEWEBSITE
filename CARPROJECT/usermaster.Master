@@ -1,0 +1,130 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="usermaster.master.cs" Inherits="CARPROJECT.usermaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>User Home</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: #f9fafb;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            background-color: #0f172a;
+            color: #38bdf8;
+            padding: 25px 0;
+            font-size: 30px;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+        }
+
+        /* Content area */
+        .content-area {
+            padding: 30px;
+        }
+
+        /* Category card */
+        .category-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 15px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .category-card img {
+            max-width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .category-card a {
+            display: block;
+            font-weight: 600;
+            font-size: 18px;
+            margin: 5px 0;
+            color: #0f172a;
+            text-decoration: none;
+        }
+
+        .category-card a:hover {
+            color: #38bdf8;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <!-- Header -->
+        <div class="header">
+            User Home
+        </div>
+
+        <!-- Navbar -->
+        <div class="navbar">
+            <asp:Label ID="lblCategories" runat="server" Text="Categories"></asp:Label>
+
+        </div>
+
+        <!-- Main content area -->
+        <div class="content-area">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                <!-- Categories DataList or Repeater will be injected here -->
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            © 2025 CarZone. All rights reserved.
+        </div>
+    </form>
+
+    <!-- Bootstrap JS -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

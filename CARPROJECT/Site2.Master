@@ -1,0 +1,92 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site2.master.cs" Inherits="CARPROJECT.Site2" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        /* Navbar styling */
+        .navbar {
+            background-color: #1e293b;
+            color: white;
+            padding: 12px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .navbar .brand {
+            font-size: 22px;
+            font-weight: 600;
+            color: #38bdf8;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: #334155;
+            color: #38bdf8;
+        }
+
+        /* Active page highlight */
+        .nav-links a.active {
+            background-color: #38bdf8;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        /* Content area */
+        .content-area {
+            padding: 30px;
+        }
+
+        /* Responsive Navbar */
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+        <div class="navbar">
+            <div class="brand">Admin Panel</div>
+            <div class="nav-links">
+                <a runat="server" id="lnkAddCat" href="addcategory.aspx">Add Category</a>
+                <a runat="server" id="lnkAddProd" href="addproduct.aspx">Add Product</a>
+                <a runat="server" id="lnkEditCat" href="editcategory.aspx">Edit Category</a>
+                <a runat="server" id="lnkEditProd" href="editproduct.aspx">Edit Product</a>
+            </div>
+        </div>
+
+        <div class="content-area">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
